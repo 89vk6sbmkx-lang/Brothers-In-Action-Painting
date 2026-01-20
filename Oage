@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brothers In Action Painting | Montgomery County PA</title>
+  <meta name="description" content="Brothers In Action Painting is a minority-owned professional painting company serving Montgomery County, PA. Interior, exterior, drywall, cabinets, and wallpaper removal.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Brothers In Action Painting</h1>
+  <p>Professional • Minority-Owned • Montgomery County, PA</p>
+  <a class="cta" href="tel:4452160908">Call 445-216-0908</a>
+</header>
+
+<section class="hero">
+  <h2>High-Quality Interior & Exterior Painting You Can Trust</h2>
+  <p>Serving homeowners across Montgomery County with precision, professionalism, and pride.</p>
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <ul class="services">
+    <li>Interior Painting</li>
+    <li>Exterior Painting</li>
+    <li>Residential Painting</li>
+    <li>Wallpaper Removal</li>
+    <li>Cabinet Reface & Painting</li>
+    <li>Drywall Installation & Repair</li>
+  </ul>
+</section>
+
+<section class="about">
+  <h2>About Brothers In Action Painting</h2>
+  <p>
+    Brothers In Action Painting is a proudly minority-owned painting company based in Montgomery County, Pennsylvania.
+    We specialize in clean, detailed workmanship and professional service from start to finish.
+  </p>
+  <p>
+    Our team treats your home with respect, shows up on time, communicates clearly, and delivers results that last.
+    Whether it’s a single room or a full exterior, we approach every project with the same level of care and excellence.
+  </p>
+</section>
+
+<section class="gallery">
+  <h2>Our Work</h2>
+  <div class="images">
+    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea" alt="Interior painting">
+    <img src="https://images.unsplash.com/photo-1581579185169-1c2a6b2d3b9d" alt="Exterior painting">
+    <img src="https://images.unsplash.com/photo-1598300053653-0b1c63d46f55" alt="Cabinet painting">
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Get a Free Estimate</h2>
+  <p>📍 Montgomery County, Pennsylvania</p>
+  <p>📞 <a href="tel:4452160908">445-216-0908</a></p>
+</section>
+
+<footer>
+  <p>© 2026 Brothers In Action Painting | Minority-Owned Business</p>
+</footer>
+
+</body>
+</html>
